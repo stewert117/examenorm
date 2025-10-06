@@ -1,0 +1,66 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Empleado_Habilidad;
+use App\Http\Requests\StoreEmpleado_HabilidadRequest;
+use App\Http\Requests\UpdateEmpleado_HabilidadRequest;
+
+class EmpleadoHabilidadController extends Controller
+{
+    /**
+     * Display a listing of the resource.
+     */
+    public function index()
+    {
+        //
+    }
+
+    /**
+     * Show the form for creating a new resource.
+     */
+    public function create()
+    {
+        //
+    }
+
+    /**
+     * Store a newly created resource in storage.
+     */
+    public function store(StoreEmpleado_HabilidadRequest $request)
+    {
+        //
+    }
+
+    /**
+     * Display the specified resource.
+     */
+    public function show(Empleado_Habilidad $empleado_Habilidad)
+    {
+        //
+    }
+
+    /**
+     * Show the form for editing the specified resource.
+     */
+    public function edit(Empleado_Habilidad $empleado_Habilidad)
+    {
+        //
+    }
+
+    /**
+     * Update the specified resource in storage.
+     */
+    public function update(UpdateEmpleado_HabilidadRequest $request, Empleado_Habilidad $empleado_Habilidad)
+    {
+        //
+    }
+
+    /**
+     * Remove the specified resource from storage.
+     */
+    public function destroy(Empleado_Habilidad $empleado_Habilidad)
+    {
+        //
+    }
+}
